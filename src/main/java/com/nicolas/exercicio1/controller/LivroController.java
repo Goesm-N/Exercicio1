@@ -1,6 +1,6 @@
 package com.nicolas.exercicio1.controller;
 
-import com.nicolas.exercicio1.models.Livro;
+import com.nicolas.exercicio1.entity.Livro;
 import com.nicolas.exercicio1.service.LivroService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;

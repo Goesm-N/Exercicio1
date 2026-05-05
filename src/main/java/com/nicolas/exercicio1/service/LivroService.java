@@ -1,7 +1,7 @@
 package com.nicolas.exercicio1.service;
 
 
-import com.nicolas.exercicio1.models.Livro;
+import com.nicolas.exercicio1.entity.Livro;
 import com.nicolas.exercicio1.repository.LivroRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

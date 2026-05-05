@@ -1,4 +1,4 @@
-package com.nicolas.exercicio1.models;
+package com.nicolas.exercicio1.entity;
 
 import jakarta.persistence.*;
 
